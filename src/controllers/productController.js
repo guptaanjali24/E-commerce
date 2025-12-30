@@ -1,0 +1,2 @@
+const genericController = require("./genericController");
+module.exports = genericController("products");
